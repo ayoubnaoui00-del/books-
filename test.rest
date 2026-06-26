@@ -1,0 +1,44 @@
+###
+GET http://localhost:1337
+
+###
+POST http://localhost:1337/post
+Content-Type: application/json
+
+{
+ "title": 
+"mohamed"
+,
+ "author": 
+"J.R.R. Tolkien"
+,
+ "category": 
+"Fantasy"
+,
+ "year": 
+1970
+,
+  "available": 
+true
+}
+###
+
+PUT  http://localhost:1337/put/1
+Content-Type: application/json
+
+{
+ "title": 
+"dalj;fkj;"
+,
+ "author": 
+"J.R.R. Tolkien"
+,
+ "category": 
+"Fantasy"
+,
+ "year": 
+1970
+,
+  "available": 
+true
+}
